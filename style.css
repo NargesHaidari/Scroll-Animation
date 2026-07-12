@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: cornsilk;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: vazirmatn;
+    overflow-x: hidden;
+}
+
+h1{
+    font-size: 40px;
+}
+
+.box{
+    background-color: rgba(0, 100, 0, 0.868);
+    color: white;
+    width: 400px;
+    height: 190px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 25px;
+    transform: translateX(1000px);
+    transition: transform 0.2s ease;
+    box-shadow: 4px 4px 5px rgba(0 , 0 , 0 , 0.5);
+}
+
+.box:nth-of-type(even){
+    transform: translatex(-1000px);
+}
+
+.box.show{
+    transform: translateX(0)
+}
