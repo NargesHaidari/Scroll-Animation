@@ -1,42 +1,44 @@
-*{
+* {
     box-sizing: border-box;
 }
 
-body{
+body {
     margin: 0;
-    background-color: cornsilk;
+    background-color: #f5f3ff;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
     font-family: vazirmatn;
     overflow-x: hidden;
+    color: #2e1065;
 }
 
-h1{
+h1 {
     font-size: 40px;
+    color: #6d28d9;
 }
 
-.box{
-    background-color: rgba(0, 100, 0, 0.868);
-    color: white;
+.box {
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: #ffffff;
     width: 400px;
     height: 190px;
     margin-bottom: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 10px;
+    border-radius: 15px;
     font-size: 25px;
     transform: translateX(1000px);
-    transition: transform 0.2s ease;
-    box-shadow: 4px 4px 5px rgba(0 , 0 , 0 , 0.5);
+    transition: transform 0.4s ease;
+    box-shadow: 0 8px 20px rgba(109, 40, 217, 0.25);
 }
 
-.box:nth-of-type(even){
-    transform: translatex(-1000px);
+.box:nth-of-type(even) {
+    transform: translateX(-1000px);
 }
 
-.box.show{
-    transform: translateX(0)
+.box.show {
+    transform: translateX(0);
 }
